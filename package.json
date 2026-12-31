@@ -1,0 +1,15 @@
+{
+  "name": "casa-pindal",
+  "version": "1.0.0",
+  "description": "Sitio web estático multilingüe para Casa Pindal",
+  "scripts": {
+    "start": "serve . -p 8000",
+    "test": "node tests/check.cjs",
+    "format": "prettier --write \"**/*.{html,css,js}\"",
+    "format:check": "prettier --check \"**/*.{html,css,js}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.0.0",
+    "serve": "^14.0.0"
+  }
+}
